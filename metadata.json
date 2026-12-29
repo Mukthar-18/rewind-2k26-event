@@ -1,0 +1,6 @@
+{
+  "name": "CodeExplain",
+  "description": "A modern, student-focused programming learning platform featuring interactive line-by-line code explanations, visual execution walkthroughs, guided practice, quizzes, notes, and revision tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
